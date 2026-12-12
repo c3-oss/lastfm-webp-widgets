@@ -1,6 +1,6 @@
 module github.com/c3-oss/lastfm-webp-widgets
 
-go 1.26.2
+go 1.26.12
 
 require (
 	github.com/aws/aws-lambda-go v1.54.0
