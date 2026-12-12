@@ -23,8 +23,8 @@ themes. The output can be saved locally or uploaded to S3.
 ### Now Playing
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://c3-oss.s3.amazonaws.com/lastfm-now-playing-dark.webp" width="600px">
-  <img src="https://c3-oss.s3.amazonaws.com/lastfm-now-playing-light.webp" width="500px">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/lastfm-now-playing-dark.webp" width="600px">
+  <img src=".github/assets/lastfm-now-playing-light.webp" width="500" alt="Last.fm Now Playing widget">
 </picture>
 
 
