@@ -8,7 +8,7 @@ import (
 	"os"
 
 	// internal
-	. "github.com/caian-org/lastfm-webp-widgets/internal/logger"
+	. "github.com/c3-oss/lastfm-webp-widgets/internal/logger"
 )
 
 func storageInit() {}

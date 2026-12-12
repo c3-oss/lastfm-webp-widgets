@@ -10,12 +10,12 @@ This repo renders Last.fm "now playing" widgets in headless Chrome, captures
 per-frame screenshots, and encodes animated WebP files for light and dark
 themes. The output can be saved locally or uploaded to S3.
 
-[ci-shield]: https://img.shields.io/github/actions/workflow/status/caian-org/lastfm-webp-widgets/ci.yml?label=ci&logo=github&style=flat-square
-[ci-url]: https://github.com/caian-org/lastfm-webp-widgets/actions/workflows/ci.yml
-[rel-shield]: https://img.shields.io/github/actions/workflow/status/caian-org/lastfm-webp-widgets/release.yml?label=release&logo=github&style=flat-square
-[rel-url]: https://github.com/caian-org/lastfm-webp-widgets/actions/workflows/release.yml
-[tag-shield]: https://img.shields.io/github/tag/caian-org/lastfm-webp-widgets.svg?logo=git&logoColor=FFF&style=flat-square
-[tag-url]: https://github.com/caian-org/lastfm-webp-widgets/releases
+[ci-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/lastfm-webp-widgets/ci.yml?label=ci&logo=github&style=flat-square
+[ci-url]: https://github.com/c3-oss/lastfm-webp-widgets/actions/workflows/ci.yml
+[rel-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/lastfm-webp-widgets/release.yml?label=release&logo=github&style=flat-square
+[rel-url]: https://github.com/c3-oss/lastfm-webp-widgets/actions/workflows/release.yml
+[tag-shield]: https://img.shields.io/github/tag/c3-oss/lastfm-webp-widgets.svg?logo=git&logoColor=FFF&style=flat-square
+[tag-url]: https://github.com/c3-oss/lastfm-webp-widgets/releases
 
 
 ## Widgets
@@ -23,8 +23,8 @@ themes. The output can be saved locally or uploaded to S3.
 ### Now Playing
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://caian-org.s3.amazonaws.com/lastfm-now-playing-dark.webp" width="600px">
-  <img src="https://caian-org.s3.amazonaws.com/lastfm-now-playing-light.webp" width="500px">
+  <source media="(prefers-color-scheme: dark)" srcset="https://c3-oss.s3.amazonaws.com/lastfm-now-playing-dark.webp" width="600px">
+  <img src="https://c3-oss.s3.amazonaws.com/lastfm-now-playing-light.webp" width="500px">
 </picture>
 
 
@@ -41,7 +41,7 @@ docker run \
     -e AWS_ACCESS_KEY_ID='access-key-to-upload-to-the-bucket' \
     -e AWS_SECRET_ACCESS_KEY='secret-key-to-upload-to-the-bucket' \
     -e AWS_REGION='us-east-1' \
-    ghcr.io/caian-org/lastfm-widget-now-playing:latest
+    ghcr.io/c3-oss/lastfm-widget-now-playing:latest
 ```
 
 ### Build from source

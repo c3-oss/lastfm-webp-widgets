@@ -37,7 +37,7 @@ dockers_v2:
       - lastfm-now-playing
     dockerfile: Dockerfile
     images:
-      - ghcr.io/caian-org/lastfm-widget-now-playing
+      - ghcr.io/c3-oss/lastfm-widget-now-playing
     tags:
       - "{{ .Tag }}"
       - latest
@@ -50,7 +50,7 @@ dockers_v2:
     labels:
       org.opencontainers.image.title: lastfm-widget-now-playing
       org.opencontainers.image.description: Last.fm now playing WebP widget
-      org.opencontainers.image.source: https://github.com/caian-org/lastfm-webp-widgets
+      org.opencontainers.image.source: https://github.com/c3-oss/lastfm-webp-widgets
       org.opencontainers.image.revision: "{{ .FullCommit }}"
       org.opencontainers.image.version: "{{ .Version }}"
 
