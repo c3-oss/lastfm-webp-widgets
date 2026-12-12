@@ -1,7 +1,7 @@
 services:
   lambda:
     container_name: lastfm-now-playing
-    image: ghcr.io/caian-org/lastfm-widget-now-playing:local
+    image: ghcr.io/c3-oss/lastfm-widget-now-playing:local
     build:
       context: .
       dockerfile: Dockerfile

@@ -7,11 +7,11 @@ import (
 	"path/filepath"
 
 	// internal
-	. "github.com/caian-org/lastfm-webp-widgets/internal/logger"
+	. "github.com/c3-oss/lastfm-webp-widgets/internal/logger"
 
-	"github.com/caian-org/lastfm-webp-widgets/internal/storage"
-	"github.com/caian-org/lastfm-webp-widgets/internal/util"
-	"github.com/caian-org/lastfm-webp-widgets/pkg/webpanimation"
+	"github.com/c3-oss/lastfm-webp-widgets/internal/storage"
+	"github.com/c3-oss/lastfm-webp-widgets/internal/util"
+	"github.com/c3-oss/lastfm-webp-widgets/pkg/webpanimation"
 )
 
 const (

@@ -6,10 +6,10 @@ import (
 	"os"
 
 	// internal
-	. "github.com/caian-org/lastfm-webp-widgets/internal/logger"
-	"github.com/caian-org/lastfm-webp-widgets/internal/util"
+	. "github.com/c3-oss/lastfm-webp-widgets/internal/logger"
+	"github.com/c3-oss/lastfm-webp-widgets/internal/util"
 
-	L "github.com/caian-org/lastfm-webp-widgets/pkg/client/lastfm"
+	L "github.com/c3-oss/lastfm-webp-widgets/pkg/client/lastfm"
 )
 
 const (
