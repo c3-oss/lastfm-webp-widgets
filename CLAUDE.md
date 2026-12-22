@@ -9,12 +9,12 @@ covers only what is specific to Claude Code or to quick orientation.
 
 1. `AGENTS.md` - canonical repository rules, structure, commands, build tags,
    testing, release, and agent-specific instructions.
-2. `.codex/skills/lastfm-widget-dev-workflow/SKILL.md` - default local workflow
+2. `.agents/skills/lastfm-widget-dev-workflow/SKILL.md` - default local workflow
    guidance for this repo.
 3. A subsystem skill when relevant:
-   - `.codex/skills/lastfm-widget-render-pipeline/SKILL.md`
-   - `.codex/skills/lastfm-widget-webp-cgo/SKILL.md`
-   - `.codex/skills/repo-commit-and-push/SKILL.md`
+   - `.agents/skills/lastfm-widget-render-pipeline/SKILL.md`
+   - `.agents/skills/lastfm-widget-webp-cgo/SKILL.md`
+   - `.agents/skills/repo-commit-and-push/SKILL.md`
 
 `AGENTS.md` is authoritative. If `CLAUDE.md` disagrees with it, follow
 `AGENTS.md` and reconcile this file in the same change set.
@@ -22,10 +22,9 @@ covers only what is specific to Claude Code or to quick orientation.
 ## Claude Code Specifics
 
 - Use Claude Code's native subagent feature for delegated lanes when the session
-  policy allows it. Specialists live under `.claude/agents/`, mirroring
-  `.codex/agents/`.
-- Skills are not duplicated for Claude. The canonical home is `.codex/skills/`;
-  read skills from there.
+  policy allows it. Definitions in `.claude/agents/` load the shared
+  instructions in `.agents/agents/`.
+- Claude Code discovers `.agents/skills/` through the `.claude/skills` symlink.
 - Claude Code settings live under `.claude/settings.json`. Hooks are currently
   empty.
 - Use the local checkout as the source of truth. Do not use GitHub API reads as
@@ -34,7 +33,7 @@ covers only what is specific to Claude Code or to quick orientation.
 - Serialize shared-checkout mutations to one owner: edits, generated output,
   patch application, staging, committing, rebasing, branch switching, and
   pushing.
-- After editing `AGENTS.md`, `.codex/skills/`, `.codex/agents/`, or
+- After editing `AGENTS.md`, `.agents/skills/`, `.agents/agents/`, or
   `.claude/agents/`, update this file if the Claude-facing guidance changes.
 
 ## Quick Reference
