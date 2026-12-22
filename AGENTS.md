@@ -123,10 +123,13 @@ which invokes GoReleaser and publishes GHCR images.
 ## Agent-Specific Instructions
 
 `AGENTS.md` is the canonical instruction layer for this repository. `CLAUDE.md`
-is a Claude Code pointer and quick reference. Local Codex skills live in
-`.codex/skills/`; Claude Code should read those skills from `.codex/skills/`
-rather than duplicating them under `.claude/skills/`. Specialist subagents are
-mirrored under `.codex/agents/` and `.claude/agents/`.
+is a Claude Code pointer and quick reference.
+
+- Shared specialist instructions live in `.agents/agents/`. Codex and Claude
+  Code load them through `.codex/agents/` and `.claude/agents/`.
+- Codex discovers skills in `.agents/skills/`. Claude Code uses the
+  `.claude/skills` symlink to the same directory.
+- `.codex/config.toml` enables up to two concurrent agent threads per session.
 
 When changing repository guidance, keep `AGENTS.md`, `CLAUDE.md`, skills, and
 subagents consistent in the same change set.
